@@ -1,57 +1,53 @@
-Jacquelynn Hochsprung
+# Jacquelynn Hochsprung
 
-Digital Transformation Leader | AI Product Strategist | Customer Success Executive
+**Principal Product Manager, Digital Transformation & AI Leader | Operations Automation & AI Enablement**  
+Greater Rochester, MN Metro Area · [Portfolio Hub](https://jacquelynnhochsprungprofile.manus.space/) · [LinkedIn](https://www.linkedin.com/in/jacquelynn-hochsprung) · [jfm1124@gmail.com](mailto:jfm1124@gmail.com)
 
-Building the future of enterprise intelligence at the intersection of Technical Rigor and User Adoption.
+---
 
-🚀 Executive Overview
+## Executive Overview
 
-Enterprise leader with 19+ years of experience driving digital transformation and AI-first product innovation within complex, regulated environments (Mayo Clinic, IBM). I specialize in taking "zero-to-one" AI concepts and scaling them into enterprise platforms that users actually love.
+Enterprise transformation, operations automation, and AI enablement leader with **20+ years** scaling practical, governed platforms across **architecture, engineering, and construction (AEC), healthcare, enterprise technology, and banking**. Unites engineering, operations, finance, clinical, and IT teams to eliminate repetitive friction, standardize cross-system handoffs, and drive measurable adoption through Agile, Lean, and FinOps discipline. Builds trusted communities of practice and coaches cross-functional teams of **up to 60**, managing multimillion-dollar portfolios and earning multiple out-of-cycle promotions.
 
-The Vision: Architecting Agentic AI and Knowledge Graph solutions.
+**Career Chronology:** Salas O'Brien (2026–Present) · Oritura LLC (2025–Present) · Mayo Clinic (2017–2025) · IBM Corporation (2008–2017) · Vermillion State Bank (2005–2008)
 
-The Scale: Managing $12M+ budgets and cross-functional teams of 50+.
+---
 
-The Result: Delivering $32M+ in validated business value with 92% user adoption.
+## Connected Portfolio Suite
 
-🛠️ The Three Pillars
+| Destination | Focus | Live Link |
+| :--- | :--- | :--- |
+| **Primary Career Hub** | 20+ year executive timeline, C-suite & VP operating model, Above & Below the Glass architecture, Decision Gates, Executive Showcase videos, and canonical resume | [jacquelynnhochsprungprofile.manus.space](https://jacquelynnhochsprungprofile.manus.space/) |
+| **Case Studies & Work Examples** | 8-platform enterprise integration, governed transformation across eras (IBM, Mayo Clinic, Oritura LLC, Court Vision), and the Executive Playbook | [digxform.manus.space](https://digxform.manus.space/) |
+| **Digital Product Innovation CoP** | 3-Legged Stool framework (Design · Product · Development), change leadership resources, implementation guide, and executive endorsements | [jacquelynnaitransformationleader.manus.space](https://jacquelynnaitransformationleader.manus.space/) |
+| **Canonical December 2026 Resume** | Authoritative two-page executive resume (PDF) | [Download Resume (PDF)](https://jacquelynnhochsprungprofile.manus.space/Jacquelynn_Hochsprung_Resume.pdf) |
 
-1. AI & Product Strategy
+---
 
-I lead the development of intelligent platforms, including the Agentic Knowledge Engine (AKE). I don't just build for "features"—I build for Responsible AI (ORBIT framework) and measurable ROI.
+## Verified Impact Highlights
 
-2. Customer Success & Adoption
+- **$8M Annual Recurring Savings (Adobe Workfront CoE):** Unified fragmented enterprise workflows into a single Adobe Workfront Enterprise instance serving **70,000+ users** across Adobe Experience Cloud, Oracle Financials, and Microsoft Azure, backed by a Center of Excellence, biweekly Change Control Board, and automated billing validation.
+- **$2.46M Digital Enablement Platform (92% Adoption · 88% ROI):** Directed Mayo Clinic's Bold Forward 2030 Digital Enablement Platform roadmap, aligned **6 groups (50,000+ users)**, and founded a **500+ staff** Product Community of Practice lifting stakeholder productivity by **30%**.
+- **Agentic Knowledge Engine & ORBIT AI Governance:** Architected a semantic knowledge layer unifying **8+ legacy systems** and led **20+ workshops** applying Mayo Clinic's ORBIT responsible AI framework for privacy, data lineage, and human-in-the-loop review.
+- **Enterprise Automation & Revenue Cycle Modernization:** Cut quarterly close from **72 days to 3 days** (**$3.2M+** annual cash-flow improvement) and automated **10,000+ data-cube test scenarios**, compressing release validation from **14 days to 10 minutes** (**$280K+** annual savings, 3x release velocity).
+- **Global Analytics & FinOps Discipline (IBM):** Launched IBM Security Services' first native ABM and multi-touch attribution platform across **87 countries** (presented directly to IBM's CMO) and managed a **$12M+ global budget** at **98% forecast accuracy** across six consecutive quarters.
+- **AEC Operations Modernization & Independent Advisory:** Coordinating delivery across **200+ active Rochester AEC projects** at Salas O'Brien (~1 new activation/week) and initiating **Court Vision** (a governance-first, read-only, human-gated AEC visibility architecture on fictional sample data with a 77-cycle Rochester baseline and 41-row Trust & Validation Register); advising on AI governance and privacy-first platforms through **Oritura LLC** ([oritura.app](https://oritura.app/) · [oritura.legal](https://oritura.legal/)).
 
-Product success is defined by adoption. I treat Customer Success as a core product function, ensuring developer experience (DX) and stakeholder alignment are baked into the architecture from day one.
+---
 
-3. Digital Transformation
+## Core Focus Areas
 
-I bridge the gap between legacy systems and modern cloud infrastructure, having unified 8+ disparate platforms into singular, cohesive digital ecosystems for 70,000+ users.
+1. **Operations Automation & AI Enablement:** Governed cross-system orchestration, ORBIT responsible AI controls, human-in-the-loop review queues, and communities of practice.
+2. **Enterprise Platform Architecture:** Unified integrations across Adobe Experience Cloud (Workfront, AEM, AEP), Microsoft Azure & M365 / Power Platform, ServiceNow, Epic EHR, Oracle Financials, and AEC project-control ecosystems.
+3. **Executive Partnership & FinOps Discipline:** C-suite and VP office decision-rights alignment, intake and change control, unit economics, and evidence-first modernization gates.
 
-📈 Signature Impact
+---
 
-$32M+ in validated business value delivered through AI product innovation.
+## Connect
 
-92% User Adoption achieved within 6 months for enterprise-wide platform launches.
+- **Portfolio Hub:** [jacquelynnhochsprungprofile.manus.space](https://jacquelynnhochsprungprofile.manus.space/)
+- **LinkedIn:** [linkedin.com/in/jacquelynn-hochsprung](https://www.linkedin.com/in/jacquelynn-hochsprung)
+- **Email:** [jfm1124@gmail.com](mailto:jfm1124@gmail.com)
+- **Location:** Greater Rochester, MN Metro Area
 
-87 Countries reached through global program leadership at IBM.
-
-98% Budget Accuracy maintained over 6 consecutive quarters ($12M+ annual).
-
-🗂️ Digital Portfolio Assets
-
-🌐 Portfolio Home — Full career archive and downloadable assets.
-
-🔬 Technical Case Studies — Deep dives into AKE, RAG, and AI Governance.
-
-👥 Innovation CoP — Insights into the Community of Practice I founded.
-
-📬 Connect with Me
-
-LinkedIn: linkedin.com/in/jacquelynn-hochsprung
-
-Email: jfm1124@gmail.com
-
-Location: Oronoco/Rochester, MN (Remote-First)
-
-"Technology is the tool; adoption is the win."
+> *"Technology is the tool; adoption is the win."*
